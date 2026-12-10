@@ -1,0 +1,47 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "copyright": "2026 ytakahashicac",
+    "categories": [
+      "HEALTH_AND_FITNESS",
+      "LIFESTYLE"
+    ],
+    "info": {
+      "ja": {
+        "title": "Okaeri",
+        "subtitle": "戻ってきたことをお祝いする習慣アプリ",
+        "description": "Okaeriは、三日坊主になりがちな人のための、やさしい習慣アプリです。続けた日数よりも、「戻ってきた」ことをお祝いします。\n\n・今日の1つだけ：画面に出るのは、その日の小さな習慣ひとつだけ。「できた！」を押せば完了です。\n・おかえり演出：しばらくぶりに戻ってきた日は、紙吹雪とあたたかいメッセージでお迎えします。\n・戻ってきた記録ページ：戻ってきた回数、最長の連続日数、できた日の合計、これまでの再開を一覧で見られます。\n・ここ7日間のようすを、小さなバーでひと目で確認できます。\n・習慣は「深呼吸を1回」「水を一口のむ」「本を1ページ読む」など6つのなかから選べます。\n\nクリームとオレンジのあたたかい見た目で、日本語と英語を切り替えて使えます。\n\n毎日のちょっとしたことを続けたいけれど、途切れるたびに自分を責めてしまう。そんな人に使ってほしいアプリです。",
+        "keywords": [
+          "三日坊主",
+          "習慣化",
+          "セルフケア"
+        ],
+        "promoText": "途切れても大丈夫。戻ってきた日を、紙吹雪とメッセージでお祝いします。毎日のちょっとした習慣を、やさしく続けよう。",
+        "marketingUrl": "https://ytakahashicac.github.io/okaeri-habit/",
+        "supportUrl": "https://github.com/ytakahashicac/okaeri-habit/issues",
+        "privacyPolicyUrl": "https://ytakahashicac.github.io/okaeri-habit/privacy.html#ja"
+      },
+      "en-US": {
+        "title": "Okaeri",
+        "subtitle": "Celebrate every comeback",
+        "description": "Okaeri is a gentle habit app for people who tend to drop habits after a few days. Instead of punishing a broken streak, it celebrates the moment you come back.\n\n- One thing for today: the main screen shows just one small habit. Tap \"Done!\" when you have finished it.\n- Welcome-back celebration: when you return after some days away, you are greeted with confetti and a warm message.\n- Comeback journal: see how many times you came back, your longest streak, your total days done, and a list of your past comebacks.\n- A simple 7-day view shows your recent days at a glance.\n- Choose from six tiny habits, such as taking one deep breath, sipping some water, or reading one page.\n\nWith a warm cream-and-orange look, Okaeri works in both Japanese and English and lets you switch between them.\n\nIf you want to keep up small daily habits but feel bad every time you slip, this app is for you.",
+        "keywords": [
+          "habit",
+          "habit tracker",
+          "streak",
+          "comeback",
+          "routine",
+          "daily",
+          "self care",
+          "journal",
+          "motivation",
+          "tiny habits"
+        ],
+        "promoText": "Missed a few days? That's okay. Okaeri welcomes you back with confetti and kind words, so small daily habits feel gentle.",
+        "marketingUrl": "https://ytakahashicac.github.io/okaeri-habit/",
+        "supportUrl": "https://github.com/ytakahashicac/okaeri-habit/issues",
+        "privacyPolicyUrl": "https://ytakahashicac.github.io/okaeri-habit/privacy.html#en"
+      }
+    }
+  }
+}

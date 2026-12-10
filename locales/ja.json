@@ -1,0 +1,8 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Okaeri"
+  },
+  "android": {
+    "app_name": "Okaeri"
+  }
+}
